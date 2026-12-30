@@ -1,0 +1,4 @@
+metric,manual_score,automatic_score,difference
+correctness,3.6666666666666665,5.0,1.3333333333333335
+faithfulness,3.6666666666666665,5.0,1.3333333333333335
+relevance,5.0,5.0,0.0

@@ -1,0 +1,6 @@
+question,expected_answer,ai_answer,similarity_score,is_correct
+How often should employees change passwords?,Employees must change their passwords every 90 days.,Employees must change their passwords every 90 days.,1.0,True
+How many annual leave days are employees eligible for?,Employees are eligible for 20 days of annual leave per calendar year.,Employees are eligible for 20 annual leave days per year.,0.847,True
+How many unused leave days can employees carry forward?,Employees can carry forward a maximum of 5 unused annual leave days.,Employees can carry forward 10 unused annual leave days.,0.733,False
+Who approves planned leave requests?,The reporting manager must approve planned leave.,The reporting manager must approve planned leave.,1.0,True
+How far in advance should employees submit leave requests?,At least 5 working days in advance.,Employees should submit leave requests 10 working days in advance.,0.356,False

@@ -1,0 +1,17 @@
+
+Company IT Security Policy
+
+1. Employees must use strong passwords
+   to protect their company accounts.
+
+2. Employees must change their passwords
+   every 90 days.
+
+3. Employees must never share their
+   passwords with other people.
+
+4. Employees must report any security
+   incidents to the IT department.
+
+5. Employees should not open suspicious
+   links or email attachments.

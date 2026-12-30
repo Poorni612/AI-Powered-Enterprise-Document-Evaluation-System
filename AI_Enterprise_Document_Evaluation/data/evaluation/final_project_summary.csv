@@ -1,0 +1,8 @@
+Metric,Value
+Total Benchmark Questions,15.0
+Answerable Questions,10.0
+Unanswerable Questions,5.0
+Preliminary Pass Rate (%),100.0
+Average Correctness,5.0
+Average Faithfulness,5.0
+Correct Abstention Rate (%),100.0

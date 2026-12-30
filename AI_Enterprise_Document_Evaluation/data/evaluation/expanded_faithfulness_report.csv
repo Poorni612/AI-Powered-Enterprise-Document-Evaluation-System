@@ -1,0 +1,11 @@
+question,faithfulness,reason
+How often should employees change passwords?,5,"The AI answer is fully supported by the provided document context, as it explicitly states that employees should change their passwords every 90 days."
+How many annual leave days are employees eligible for?,5,"The AI answer directly matches the information provided in the document context, stating that employees are eligible for 20 days of annual leave per calendar year."
+How many unused leave days can employees carry forward?,5,"The AI answer is directly supported by the first two policies in the document, which state the maximum unused annual leave days an employee can carry forward is 5."
+Who approves planned leave requests?,5,"The AI answer is directly supported by the Company Leave Policy 3, which explicitly states that employees must get approval from their reporting manager for planned leave."
+How far in advance should employees submit leave requests?,5,The AI answer is directly supported by the document context.
+What must employees do after a security incident?,5,The AI answer is directly supported by the relevant sections of the document context.
+Can employees share their passwords?,5,The AI answer directly aligns with the information provided in the company's IT Security Policies.
+What should employees avoid opening?,5,The AI answer is directly supported by the given document context.
+What happens to unused annual leave above 5 days?,5,The AI answer accurately reflects the information provided in the document context.
+What should employees check before requesting leave?,5,The AI answer is directly supported by the provided document context.

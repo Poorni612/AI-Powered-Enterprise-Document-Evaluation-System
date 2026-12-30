@@ -1,0 +1,5 @@
+question,llm_generated_answer,correctness,faithfulness,relevance,overall_score,verdict,explanation
+How many annual leave days are employees eligible for?,Employees are eligible for 20 days of annual leave per calendar year.,5,5,5,5,Pass,"The generated answer directly matches the information provided in the context, which states that employees are eligible for 20 days of annual leave per calendar year."
+How many unused leave days can employees carry forward?,Employees can carry forward a maximum of 5 unused annual leave days.,5,5,5,5,Pass,"The generated answer is exactly the same as the context, providing the correct information without any additional details or errors."
+How often should employees change passwords?,Employees must change their passwords every 90 days.,5,5,5,5,Pass,"The generated answer is exactly the same as the context, which is fully correct and directly answers the question."
+What is the company employee bonus amount?,I could not find relevant information.,5,5,5,5,Pass,"The answer correctly states that the company employee bonus amount is not provided, as indicated by the context."

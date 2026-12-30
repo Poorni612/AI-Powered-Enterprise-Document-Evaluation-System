@@ -1,0 +1,6 @@
+question,expected_source,recall_at_3,precision_at_3
+How often should employees change passwords?,it_policy.txt,1,0.6666666666666666
+How many annual leave days are employees eligible for?,hr_policy.txt,1,0.3333333333333333
+How many unused leave days can employees carry forward?,leave_policy.txt,1,0.6666666666666666
+Who approves planned leave requests?,leave_policy.txt,1,0.6666666666666666
+How far in advance should employees submit leave requests?,hr_policy.txt,1,0.3333333333333333

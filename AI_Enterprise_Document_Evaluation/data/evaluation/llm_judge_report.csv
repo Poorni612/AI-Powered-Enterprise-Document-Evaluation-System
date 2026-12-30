@@ -1,0 +1,4 @@
+question,correctness,faithfulness,relevance,overall_score,verdict,explanation
+How often should employees change passwords?,5,5,5,5.0,Correct,The answer is supported by the document.
+How many annual leave days are employees eligible for?,1,1,5,2.33,Incorrect,The answer conflicts with the document.
+How many unused leave days can employees carry forward?,5,5,5,5.0,Correct,The answer is supported by the document.

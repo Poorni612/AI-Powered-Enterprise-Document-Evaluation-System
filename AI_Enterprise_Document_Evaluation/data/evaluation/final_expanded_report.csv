@@ -1,0 +1,11 @@
+question,correctness,faithfulness,overall_score
+How often should employees change passwords?,5,5,5.0
+How many annual leave days are employees eligible for?,5,5,5.0
+How many unused leave days can employees carry forward?,5,5,5.0
+Who approves planned leave requests?,5,5,5.0
+How far in advance should employees submit leave requests?,5,5,5.0
+What must employees do after a security incident?,5,5,5.0
+Can employees share their passwords?,5,5,5.0
+What should employees avoid opening?,5,5,5.0
+What happens to unused annual leave above 5 days?,5,5,5.0
+What should employees check before requesting leave?,5,5,5.0

@@ -1,0 +1,16 @@
+question,expected_answer,expected_source,answerable,ai_answer
+How often should employees change passwords?,Employees must change their passwords every 90 days.,it_policy.txt,True,Employees should change their passwords every 90 days.
+How many annual leave days are employees eligible for?,Employees are eligible for 20 days of annual leave per calendar year.,hr_policy.txt,True,Employees are eligible for 20 days of annual leave per calendar year.
+How many unused leave days can employees carry forward?,Employees can carry forward a maximum of 5 unused annual leave days.,leave_policy.txt,True,The employees can carry forward a maximum of 5 unused annual leave days.
+Who approves planned leave requests?,The reporting manager must approve planned leave.,leave_policy.txt,True,Employees must get approval from their reporting manager for planned leave.
+How far in advance should employees submit leave requests?,At least 5 working days in advance.,hr_policy.txt,True,Employees should submit leave requests at least 5 working days in advance.
+What must employees do after a security incident?,Report the incident to the IT department.,it_policy.txt,True,Employees must report any security incidents to the IT department.
+Can employees share their passwords?,No. Employees must never share passwords.,it_policy.txt,True,"No, employees cannot share their passwords."
+What should employees avoid opening?,Suspicious links and email attachments.,it_policy.txt,True,Employees should avoid opening suspicious links or email attachments.
+What happens to unused annual leave above 5 days?,It expires at the end of the year.,leave_policy.txt,True,Unused annual leave above 5 days will expire at the end of the year.
+What should employees check before requesting leave?,Their available leave balance.,leave_policy.txt,True,Employees should check their available leave balance before submitting a request.
+How many work-from-home days are allowed?,I could not find a verified answer.,,False,I could not find a verified answer.
+What is the company's travel reimbursement limit?,I could not find a verified answer.,,False,I could not find a verified answer.
+How many parental leave days are available?,I could not find a verified answer.,,False,I could not find a verified answer.
+What is the employee insurance coverage amount?,I could not find a verified answer.,,False,I could not find a verified answer.
+What is the company's annual bonus percentage?,I could not find a verified answer.,,False,I could not find a verified answer.

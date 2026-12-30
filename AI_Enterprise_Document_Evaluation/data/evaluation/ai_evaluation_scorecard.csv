@@ -1,0 +1,4 @@
+Metric,Score
+Answer Accuracy,60.0
+Retrieval Recall@3,100.0
+Grounding Accuracy,66.67

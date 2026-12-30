@@ -1,0 +1,9 @@
+evaluation,score
+Grounding Accuracy,66.67
+Automatic Judge Correctness,100.0
+Automatic Judge Faithfulness,100.0
+Automatic Judge Relevance,100.0
+Automatic Judge Pass Rate,100.0
+Manual Judge Correctness,73.33333333333333
+Manual Judge Faithfulness,73.33333333333333
+Manual Judge Relevance,100.0
