@@ -61,18 +61,4 @@ These are preliminary results from a small test dataset.
 The same local LLM generates and judges answers, so independent
 human validation is required.
 
-## Project Structure
 
-```text
-AI_Enterprise_Document_Evaluation/
-|
-|-- data/
-|   |-- documents/
-|   |-- evaluation/
-|
-|-- notebooks/
-|   |-- 01_document_processing.ipynb
-|
-|-- results/
-|
-|-- README.md
